@@ -182,7 +182,7 @@ const dict: Record<Lang, Dict> = {
     about: {
       label: "Sobre mí",
       statement: "Soy Nico, Desarrollador de Software, obsesionado con el detalle y con que cada proyecto se sienta único.",
-      p2: "Recibido como Software Developer, no dejé de perfeccionarme — llevado por la curiosidad y las ganas de crear cosas que se vean y funcionen increíble. Combino diseño y código para construir webs rápidas, seguras y con personalidad.",
+      p2: "Formado como desarrollador de software, no dejé de perfeccionarme — llevado por la curiosidad y las ganas de crear cosas que se vean y funcionen increíble. Combino diseño y código para construir webs rápidas, seguras y con personalidad.",
       p3: "Cada proyecto lo encaro de cero: cuido desde la primera animación hasta la última línea de código. Si buscás a alguien que se tome tu web como propia, estás en el lugar correcto.",
       stackTitle: "Tecnologías que uso",
     },
@@ -333,7 +333,7 @@ const dict: Record<Lang, Dict> = {
     about: {
       label: "About me",
       statement: "I'm Nico, a Software Developer obsessed with detail and making every project feel unique.",
-      p2: "Graduated as a Software Developer, I never stopped improving — driven by curiosity and the will to build things that look and work amazingly. I combine design and code to build fast, secure websites with personality.",
+      p2: "Trained as a Software Developer, I never stopped improving — driven by curiosity and the will to build things that look and work amazingly. I combine design and code to build fast, secure websites with personality.",
       p3: "I approach every project from scratch: I care about everything from the first animation to the last line of code. If you're looking for someone who treats your website as their own, you're in the right place.",
       stackTitle: "Technologies I use",
     },
